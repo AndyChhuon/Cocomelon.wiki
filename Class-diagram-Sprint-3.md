@@ -1,1 +1,1 @@
-![Context-ClassDiagram_Grasp_GOF](https://github.com/AndyChhuon/Cocomelon/assets/98287121/08ba342b-73cb-4d57-a7e9-8f3e921e6f1d)
+![Context-ClassDiagram_Grasp_GOFfinal](https://github.com/AndyChhuon/Cocomelon/assets/98287121/63c6aff2-0e6b-468a-8375-e65929290f25)
